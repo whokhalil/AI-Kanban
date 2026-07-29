@@ -1,0 +1,9 @@
+{
+	"ignore": [
+		"knexfile.js",
+		"/client/"
+	],
+	"watch": [
+		"*"
+	]
+}
