@@ -46,7 +46,6 @@ const App = () => (
         >
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/my-tasks" element={<MyTasks />} />
-          <Route path="/calendar" element={<Calendar />} />
           <Route path="/team" element={<Team />} />
           {/* <Route path="/settings" element={<Settings />} /> */}
           <Route path="/board/:boardId" element={<BoardPage />} />

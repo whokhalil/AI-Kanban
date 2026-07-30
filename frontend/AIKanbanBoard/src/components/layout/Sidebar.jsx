@@ -100,7 +100,6 @@ const Sidebar = ({ collapsed, onToggle, onCreateBoard, onCommand }) => {
       <nav className="space-y-1 px-3">
         <NavItem to="/dashboard" icon={LayoutDashboard} label="Dashboard" collapsed={collapsed} />
         <NavItem to="/my-tasks" icon={CheckSquare} label="My Tasks" collapsed={collapsed} />
-        <NavItem to="/calendar" icon={Calendar} label="Calendar" collapsed={collapsed} />
         <NavItem to="/team" icon={Users} label="Team" collapsed={collapsed} />
       </nav>
 
